@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080f20" />
+    <meta
+      name="description"
+      content="Explore every step of DFS maze generation, constrained passages, and BFS shortest-path search."
+    />
+    <script>
+      // Apply the saved preference before the first paint; navy is the default.
+      try {
+        if (localStorage.getItem('maze-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f5f7fb';
+        }
+      } catch {
+        /* Storage is optional. */
+      }
+    </script>
+    <title>A-Maze-ing · Algorithm Lab</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
